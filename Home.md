@@ -6,8 +6,9 @@
 
 ## Зміст
 
-### Дослідницькі нотатки
-- [FastMCP: code mode](FastMCP-Code-Mode) — code mode, skills, агенти на pydantic-ai
+### Консультації
+- [Consultation 1 — FastMCP code mode](Consultation-1-FastMCP-Code-Mode) — code mode, skills, агенти на pydantic-ai
+- [Consultation 2 — Reliability & Validation](Consultation-2-Reliability-and-Validation) — типізація, помилки, трасування, моніторинг, контроль витрат
 
 ### Архітектура (буде додано)
 - Огляд системи — топологія, шари, компоненти
